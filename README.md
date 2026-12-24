@@ -11,7 +11,7 @@ The database supports two types of users: `attendee` and `organizer`. Organizers
 
 The database also maintains booking history, tracks available seats, and helps generate reports about event bookings, ticket sales, and revenue.
 
-**GitHub Repository:** https://github.com/abubakkarsiddik123/EventHive-Db
+**GitHub Repository:** https://github.com/abubakkarsiddik123/EventHive_DB
 
 ## 2. Design Considerations
 
