@@ -140,7 +140,7 @@ A user can book multiple events, and an event can receive bookings from multiple
 
 The ERD illustrates the three database tables, their attributes, primary keys, foreign keys, constraints, and relationships.
 
-**ERD Link:** [PASTE YOUR PUBLIC DRAWSQL VIEW LINK HERE]
+**ERD Link:** https://drawsql.app/draw?t=908bba18-9c20-46d9-8f83-6cc61b6c44ce&view=1
 
 ## 6. SQL Queries and Explanations
 
