@@ -224,7 +224,7 @@ The viva video contains answers to all four assignment questions.
 
 Each answer is recorded with the camera on, face visible, and without screen sharing. Each answer follows the required duration of 2–4 minutes.
 
-**Viva Video Link:** [PASTE YOUR PUBLIC VIVA VIDEO LINK HERE]
+**Viva Video Link:** https://drive.google.com/drive/folders/1kI-qxVrMO1IQefKMwIe8ggIvxWMApruI
 
 ## 8. Conclusion
 
